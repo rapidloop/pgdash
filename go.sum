@@ -1,4 +1,4 @@
 github.com/pborman/getopt v1.1.0 h1:eJ3aFZroQqq0bWmraivjQNt6Dmm5M0h2JcDW38/Azb0=
 github.com/pborman/getopt v1.1.0/go.mod h1:FxXoW1Re00sQG/+KIkuSqRL/LwQgSkv7uyac+STFsbk=
-github.com/rapidloop/pgmetrics v1.19.1 h1:61T4xXqTLvzzs2n2NOfsoYKmaQAprIOSSA2PiJjpB8g=
-github.com/rapidloop/pgmetrics v1.19.1/go.mod h1:nGFvEMG4jbUyWXlkpt9yhk9PrE4FLEtOW39P+D9bSkI=
+github.com/rapidloop/pgmetrics v1.20.0 h1:LDTNPtV17cmh5VmnKjfPC/2WdVvgoaQaakckKOrb+48=
+github.com/rapidloop/pgmetrics v1.20.0/go.mod h1:s95AgWiUjCgHLAURCxZI9PuVX763HbG9oVOWO5Ws2Vs=
